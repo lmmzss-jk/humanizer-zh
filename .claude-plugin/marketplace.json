@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "humanizer-zh",
+  "owner": {
+    "name": "lmmzss-jk",
+    "url": "https://github.com/lmmzss-jk"
+  },
+  "description": "安装 Humanizer-ZH 作为 Claude Code 中文去 AI 味插件。",
+  "plugins": [
+    {
+      "name": "humanizer-zh",
+      "source": "./",
+      "description": "去掉中文文章里的 AI 味，把稿子改回像人写的话，同时不改动原意与事实。",
+      "license": "MIT",
+      "keywords": [
+        "writing",
+        "editing",
+        "humanize",
+        "chinese",
+        "prose",
+        "style"
+      ]
+    }
+  ]
+}

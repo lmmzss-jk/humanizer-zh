@@ -1,0 +1,23 @@
+{
+  "name": "humanizer-zh",
+  "description": "去掉中文文章里的 AI 味，把稿子改回像人写的话，同时不改动原意与事实。",
+  "version": "1.0.0",
+  "author": {
+    "name": "lmmzss-jk",
+    "url": "https://github.com/lmmzss-jk"
+  },
+  "homepage": "https://github.com/lmmzss-jk/humanizer-zh",
+  "repository": "https://github.com/lmmzss-jk/humanizer-zh",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "humanize",
+    "chinese",
+    "prose",
+    "style"
+  ],
+  "skills": [
+    "./"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "humanizer-zh",
+  "plugins": [
+    {
+      "name": "humanizer-zh",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

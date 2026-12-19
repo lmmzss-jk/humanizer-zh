@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer-ZH"
+  short_description: "把有 AI 味的中文稿子，改回像人写的话"
+  default_prompt: "用 $humanizer-zh 帮我去掉这段中文里的 AI 味，保留原意和事实。"

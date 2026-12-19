@@ -1,0 +1,10 @@
+# Local private workspace (never tracked)
+training/
+
+# OS & editor caches
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/

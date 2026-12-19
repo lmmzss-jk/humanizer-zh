@@ -1,0 +1,34 @@
+{
+  "name": "humanizer-zh",
+  "version": "1.0.0",
+  "description": "去掉中文文章里的 AI 味，把稿子改回像人写的话，同时不改动原意与事实。",
+  "author": {
+    "name": "lmmzss-jk",
+    "url": "https://github.com/lmmzss-jk"
+  },
+  "homepage": "https://github.com/lmmzss-jk/humanizer-zh",
+  "repository": "https://github.com/lmmzss-jk/humanizer-zh",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "humanize",
+    "chinese",
+    "prose",
+    "style"
+  ],
+  "skills": "./",
+  "interface": {
+    "displayName": "Humanizer-ZH",
+    "shortDescription": "把有 AI 味的中文稿子，改回像人写的话",
+    "longDescription": "Humanizer-ZH 参考 blader/humanizer，面向中文写作场景（公众号、随笔、产品文、技术科普），系统识别 26 类常见中文 AI 写作痕迹，在不改变事实与原意的前提下，把稿子改回自然、有呼吸感的人类表达。",
+    "category": "Productivity",
+    "developerName": "lmmzss-jk",
+    "websiteUrl": "https://github.com/lmmzss-jk/humanizer-zh",
+    "defaultPrompt": [
+      "用 $humanizer-zh 帮我去掉这段中文里的 AI 味，保留原意和事实。",
+      "帮我检查这篇文章里有哪些中文 AI 写作痕迹，先不要直接改写。",
+      "把这份 Markdown 文稿按中文自然语感润色，去掉翻译腔和套话。"
+    ]
+  }
+}
